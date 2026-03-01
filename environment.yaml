@@ -1,0 +1,25 @@
+name: zero-shot-env
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pip
+  - pandas
+  - numpy
+  - scikit-learn
+  - tqdm
+  - matplotlib
+  - seaborn
+  - scipy
+  - pytorch=2.7.1
+  - pytorch-cuda=12.4
+  - pip:
+      - transformers==5.0.0
+      - accelerate>=0.26.0
+      - datasets
+      - safetensors
+      - ferret-xai
+      - wandb
